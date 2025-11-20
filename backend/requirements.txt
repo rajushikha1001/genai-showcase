@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+httpx
+jinja2
+python-dotenv
+sqlalchemy
+pgvector
+langchain
+sentence-transformers
+faiss-cpu
+openai
+cohere
+anthropic
+pillow
+pydub
